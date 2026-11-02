@@ -1,24 +1,28 @@
-# Guía de Uso
+# Checklist
 
-Esta es una aplicación simple de escritorio para gestionar tu inventario o lista de objetos.
+Aplicación de escritorio en Python para organizar listas por categorías. Cada categoría contiene elementos con un valor actual y uno esperado; la interfaz indica visualmente cuándo se alcanza el objetivo.
 
 ## Requisitos
-- Tener instalado **Python**. (Si no lo tienes, descárgalo en [python.org](https://www.python.org/downloads/)).
-- No se requiere ninguna librería externa adicional, usa las que vienen por defecto con Python (`tkinter`, `json`).
 
-## Cómo Ejecutar
-1. Abre esta carpeta.
-2. Haz doble clic en el archivo `ejecutar_checklist.bat` (si lo creé) o abre una terminal y escribe:
-   ```bash
-   python checklist.py
-   ```
+- Python 3
+- Tkinter, incluido habitualmente con Python
 
-## Funcionalidades
-- **Agregar**: Presiona el botón azul "+ Agregar Objeto" abajo.
-- **Editar**: Escribe directamente en las casillas.
-- **Colores**:
-    - **Verde**: Tienes la cantidad suficiente o más (Actual >= Esperado).
-    - **Rojo**: Te falta cantidad (Actual < Esperado).
-- **Guardado**: Todo se guarda automáticamente en `checklist_data.json` cada vez que escribes.
-- **Borrar**: Usa el botón rojo 'x' al lado de cada fila.
+No requiere paquetes externos.
 
+## Ejecutar
+
+En Windows, abre `ejecutar_checklist.bat`. También puedes iniciarla desde una terminal:
+
+```bash
+python checklist.py
+```
+
+## Funciones
+
+- Crear y eliminar categorías.
+- Añadir, editar y eliminar elementos.
+- Registrar el valor actual y el valor esperado de cada elemento.
+- Guardar los datos automáticamente en `checklist_data.json`, en la carpeta desde la que se ejecuta la aplicación.
+- Ver el progreso de cada categoría mediante colores.
+
+Los datos se guardan localmente en el equipo.
